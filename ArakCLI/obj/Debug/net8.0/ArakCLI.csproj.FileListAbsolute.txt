@@ -1,0 +1,15 @@
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\bin\Debug\net8.0\ArakCLI.exe
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\bin\Debug\net8.0\Arak2024.txt
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\bin\Debug\net8.0\ArakCLI.deps.json
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\bin\Debug\net8.0\ArakCLI.runtimeconfig.json
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\bin\Debug\net8.0\ArakCLI.dll
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\bin\Debug\net8.0\ArakCLI.pdb
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\ArakCLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\ArakCLI.AssemblyInfoInputs.cache
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\ArakCLI.AssemblyInfo.cs
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\ArakCLI.csproj.CoreCompileInputs.cache
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\ArakCLI.dll
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\refint\ArakCLI.dll
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\ArakCLI.pdb
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\ArakCLI.genruntimeconfig.cache
+C:\Users\AutoWolf\source\repos\ArakCLI\ArakCLI\obj\Debug\net8.0\ref\ArakCLI.dll

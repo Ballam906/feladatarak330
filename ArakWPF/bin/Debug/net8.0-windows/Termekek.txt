@@ -1,0 +1,65 @@
+Rövidkaraj ==> +20
+Sertéshús ==> +140
+Marhahús ==> -80
+Bontott csirke ==> -10
+Csirkecomb ==> -40
+Csirkeszárny ==> -40
+Pulykamellfilé ==> +70
+Csirkemellfilé (csont és bőr nélkül) ==> +370
+Szárazkolbász ==> +60
+Téliszalámi ==> -150
+Pulykamell sonka ==> +80
+Párizsi felvágott ==> +10
+Virsli ==> -30
+Olasz felvágott ==> +40
+Pontyszelet vagy filé ==> +210
+Tojás ==> +167
+Pasztőrözött ESL tej ==> +36
+Pasztőrözött ESL tej ==> +61
+UHT tartós tej dobozban ==> +137
+Sajt ==> +410
+Tejföl ==> +210
+Gyümölcsjoghurt ==> +14
+Tejföl 12% zsírtartalommal ==> +48
+Vaj ==> +94
+Sertészsír ==> -37
+Csemegeszalonna ==> +10
+Napraforgó-étolaj ==> +96
+Tejes margarin ==> -41
+Liszt ==> +82
+Rétesliszt ==> -1
+Rizs ==> +13
+Kenyér ==> +30
+Félbarna kenyér ==> +12
+Zsemle ==> +0
+Kakaós csiga ==> +6
+Spagetti ==> -69
+Kristálycukor ==> -2
+Kakaópor ==> +17
+Mogyorós tejcsokoládé ==> +33
+Jégkrém ==> +150
+Háztartási keksz ==> -110
+Akácméz ==> -550
+Sárgarépa ==> -6
+Vöröshagyma ==> -89
+Fejes káposzta ==> +78
+Paradicsom ==> -190
+Zöldpaprika (szántóföldi és primőr együtt) ==> -170
+Uborka ==> -240
+Gomba ==> +100
+Alma ==> +91
+Görögdinnye ==> -6
+Körte ==> +10
+Citrom ==> +58
+Banán ==> +2
+Narancs ==> +83
+Dobozos narancslé ==> +313
+Gyorsfagyasztott zöldborsó ==> +10
+Csemegekukorica-konzerv ==> -120
+Gyümölcslekvár ==> -30
+Szárazbab ==> +20
+Tisztított dió ==> -150
+Hasábburgonya ==> +104
+Bors ==> +15
+Fűszerpaprika ==> -240
+Só ==> -4

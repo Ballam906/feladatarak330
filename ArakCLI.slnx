@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ArakCLI/ArakCLI.csproj" />
+  <Project Path="ArakTest/ArakTest.csproj" />
+  <Project Path="ArakWPF/ArakWPF.csproj" />
+</Solution>
